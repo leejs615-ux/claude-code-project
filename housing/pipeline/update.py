@@ -9,7 +9,7 @@ weekly.json  첫 줄 {"codes":[...]}, 다음 줄부터 한 주에 한 줄 ["YYYY
 prices.json  첫 줄 {"months":[...]}, 다음 줄부터 지역 하나에 한 줄
              [코드, 25평 중위(만원), 건수, 34평 중위, 건수, 39평 중위, 건수, 42평 중위, 건수, 평당가 중위(만원), 전체 건수] (달마다 배열)
 meta.json    확인 시각, 과거 값이 수정된 내역, 점검 결과
-events.json  기준금리와 부동산 대책. 금리 변화만 여기서 더한다. 대책은 사람이 확인하고 넣는다. 없으면 건너뛴다.
+events.json  기준금리와 부동산 대책. 금리 변화만 여기서 더한다. 대책은 add_policy.py 로 넣는다. 없으면 건너뛴다.
 long.json    2003년부터의 월간 지수(long.py 로 만든다). 여기서는 건드리지 않는다.
 """
 import calendar, collections, datetime as dt, json, os, statistics, subprocess, sys, urllib.request
